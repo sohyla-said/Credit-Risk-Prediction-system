@@ -1,0 +1,7 @@
+.vscode/
+airflow_venv/
+mlruns/
+data/
+models/
+src/__pycache__/
+src/main_model2.py
